@@ -1,5 +1,7 @@
 # Gaussian mixture density estimation in Lean 4
 
+The main pdf is https://github.com/AlkisK/optimal_density_estimation_GMMs/blob/main/optimal_density_GMM.pdf
+
 The main result is **`GMM.Full.iid_gaussian_mixtures` in `GMMIID.lean`**. It treats every \(d,k\ge1\), \(0<\varepsilon\le1\), arbitrary means, positive definite covariance matrices, and nonnegative weights summing to one. It requires no lower bound on the weights or covariance eigenvalues, and no component separation.
 
 ## Statistical guarantee
